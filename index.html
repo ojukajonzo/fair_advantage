@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>20 Unfair Advantages You Can Build Up in Your Life</title>
+  <style>
+    :root {
+      --bg: #0d0d0d;
+      --card: #161616;
+      --border: #2a2a2a;
+      --text: #e8e8e8;
+      --muted: #a0a0a0;
+      --accent: #f0f0f0;
+      --number: #666;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px 30px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .attribution {
+      margin-top: 16px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .attribution a {
+      color: #fff;
+      text-decoration: none;
+      border-bottom: 1px solid #555;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 40px;
+      padding: 0 10px;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      transition: all 0.2s;
+    }
+
+    nav a:hover {
+      background: var(--card);
+      color: var(--text);
+      border-color: #444;
+    }
+
+    .advantage {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+      transition: border-color 0.2s;
+    }
+
+    .advantage:hover {
+      border-color: #444;
+    }
+
+    .advantage-header {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .number {
+      font-size: 0.9rem;
+      color: var(--number);
+      font-weight: 500;
+      min-width: 50px;
+    }
+
+    .title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    .idea {
+      margin-bottom: 20px;
+      color: var(--text);
+    }
+
+    .idea strong {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .steps {
+      background: rgba(255,255,255,0.03);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+
+    .steps strong {
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .steps ol {
+      padding-left: 22px;
+    }
+
+    .steps li {
+      margin-bottom: 14px;
+    }
+
+    .steps li:last-child {
+      margin-bottom: 0;
+    }
+
+    .steps li strong {
+      display: inline;
+      font-size: 1rem;
+      text-transform: none;
+      letter-spacing: normal;
+      color: var(--accent);
+      margin-bottom: 0;
+    }
+
+    .steps li p {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 1.6rem; }
+      .title { font-size: 1.3rem; }
+      .advantage { padding: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>20 Unfair Advantages<br>You Can Build Up in Your Life</h1>
+      <p class="subtitle">Practical skills and habits that compound over time</p>
+      <p class="attribution">
+        Extracted from the original post by 
+        <a href="https://x.com/BuzzMalx/status/2131807394741239940" target="_blank" rel="noopener">@BuzzMalx</a>
+      </p>
+    </header>
+
+    <nav id="nav">
+      <!-- Filled by JavaScript -->
+    </nav>
+
+    <main id="content">
+      <!-- Content will be injected here -->
+    </main>
+
+    <footer>
+      Content originally shared by @BuzzMalx · Organised for easy reading and hosting
+    </footer>
+  </div>
+
+  <script>
+    const advantages = [
+      {
+        num: "01",
+        title: "Real Connections",
+        idea: "A few people who answer when you call can help you more than years of working alone. They tell you about new chances, give you honest advice and recommend you to others.",
+        steps: [
+          { title: "Help people without asking for anything.", desc: "People remember who helped them, and most will want to help you back when they can." },
+          { title: "Stay in touch.", desc: "A short message every few months keeps a friendship alive, so people are happy to hear from you when you need help." },
+          { title: "Meet people in your field.", desc: "Go to events, join groups and reply to people online, because most connections start with a simple conversation." },
+          { title: "Keep your word.", desc: "Do what you said you would do, on time. People only recommend someone they trust." }
+        ]
+      },
+      {
+        num: "02",
+        title: "Mentors",
+        idea: "A mentor is someone a few steps ahead of you who has already made the mistakes you're about to make. One honest talk with them can save you a lot of time and pain.",
+        steps: [
+          { title: "Pick someone a few steps ahead of you.", desc: "People who just did what you're trying to do remember it best, and they're easier to reach than famous names." },
+          { title: "Ask small, specific questions.", desc: "A short, clear question is easy to answer, so busy people are much more likely to reply." },
+          { title: "Use their advice, then tell them how it went.", desc: "Mentors keep helping the people who act on what they say." },
+          { title: "Learn from people you'll never meet.", desc: "Books, podcasts and interviews let you learn from the best people in your field for free." }
+        ]
+      },
+      {
+        num: "03",
+        title: "Comfort with Discomfort",
+        idea: "Most things that help you grow feel uncomfortable at first. If you can stay calm when things feel hard, you'll do what others avoid, and that's where the biggest rewards are.",
+        steps: [
+          { title: "Do one hard thing every day.", desc: "Small daily challenges teach your mind that feeling uncomfortable is safe." },
+          { title: "Name the feeling.", desc: "Telling yourself \"this is just discomfort\" makes it feel smaller and easier to handle." },
+          { title: "Stay a little longer.", desc: "When you want to stop, keep going for a few more minutes, and your limit slowly moves." },
+          { title: "Choose hard things on purpose.", desc: "Picking hard things yourself makes the hard things life gives you feel easier." }
+        ]
+      },
+      {
+        num: "04",
+        title: "Being Hard to Embarrass",
+        idea: "Most people hold back because they're scared of looking stupid. If you're hard to embarrass, you try more things, ask more questions and get better while others are still waiting.",
+        steps: [
+          { title: "Remember nobody is watching that closely.", desc: "Most people are busy thinking about themselves, so your mistakes are forgotten fast." },
+          { title: "Do small awkward things on purpose.", desc: "Each awkward moment you get through makes the next one less scary." },
+          { title: "Laugh at your own mistakes.", desc: "When you laugh first, others laugh with you and the moment passes quickly." },
+          { title: "Share work that isn't perfect.", desc: "Showing unfinished work gets you feedback early and makes posting feel normal." }
+        ]
+      },
+      {
+        num: "05",
+        title: "Talking to Strangers",
+        idea: "Being able to start a conversation with anyone means you can meet people anywhere you go. Most people wait for someone else to talk first, so the one who speaks first meets far more people.",
+        steps: [
+          { title: "Say the first word.", desc: "A simple hello or a comment about where you are is enough, and most people are glad someone spoke first." },
+          { title: "Ask about them.", desc: "People enjoy talking about their life and work, so a good question keeps the conversation going." },
+          { title: "Practise in small moments.", desc: "Short chats while you wait or shop make it feel normal, so it gets less scary every time." },
+          { title: "Remember that most people feel shy too.", desc: "Others are usually just as nervous as you, so they're happy when you make it easy." }
+        ]
+      },
+      {
+        num: "06",
+        title: "Friends Who Think Big",
+        idea: "The people you spend the most time with shape what you think is normal. When your friends aim high and work hard, you start doing the same without forcing it.",
+        steps: [
+          { title: "Look at who you spend time with.", desc: "Notice who leaves you inspired and who leaves you tired, and give more of your time to the first group." },
+          { title: "Go where ambitious people are.", desc: "Join communities, events and online groups where people are building things and sharing what they learn." },
+          { title: "Share your goals with them.", desc: "Friends who know what you're working on will push you, check on you and send you useful chances." },
+          { title: "Be the friend you want to have.", desc: "Celebrate their wins and help with their goals, so they want you around." }
+        ]
+      },
+      {
+        num: "07",
+        title: "Knowing What You Want Early",
+        idea: "Knowing what you want early means your time and effort all go in one direction. Many people spend years trying a bit of everything, so the ones who pick a direction early get much further.",
+        steps: [
+          { title: "Try lots of things in short bursts.", desc: "Small tests show you what you enjoy and what you're good at, without losing years." },
+          { title: "Notice what you keep coming back to.", desc: "The work you'd do even when nobody pays you is a strong clue to what you want." },
+          { title: "Write down what you want.", desc: "Putting your goal in plain words makes it clearer and makes it easier to say no to things that pull you away." },
+          { title: "Say no to good options.", desc: "Every yes takes time from your main goal, so turn down chances that don't move you toward it." }
+        ]
+      },
+      {
+        num: "08",
+        title: "Liking Most People",
+        idea: "People can feel when you like them, so they relax, trust you and want to help you. If you enjoy most people you meet, you make friends much faster and get more help along the way.",
+        steps: [
+          { title: "Look for the good in people.", desc: "Almost everyone is good at something or interesting in some way, and finding it makes talking to them easy." },
+          { title: "Be curious about their story.", desc: "Asking how people got to where they are turns small talk into a real conversation." },
+          { title: "Don't take rudeness personally.", desc: "Most people who seem rude are just busy or stressed, so stay kind and move on." }
+        ]
+      },
+      {
+        num: "09",
+        title: "A Personal Brand",
+        idea: "A personal brand is what people think of when they hear your name. When it's good, people trust you from the first message, so new chances come to you much more easily.",
+        steps: [
+          { title: "Pick what you want to be known for.", desc: "Choose one or two topics and keep talking about them, so people connect your name with them." },
+          { title: "Share your work in public.", desc: "Posting what you make, learn and think lets people see your skills, even if they've never met you." },
+          { title: "Be the same person everywhere.", desc: "When what you post matches how you act, people trust you faster." },
+          { title: "Keep going for years.", desc: "Trust grows slowly, so the people who keep sharing their work long after others quit get the most from it." }
+        ]
+      },
+      {
+        num: "10",
+        title: "An Audience",
+        idea: "An audience is a group of people who follow you because they like what you share. Anything you build or sell later starts with people already watching, while others start from zero.",
+        steps: [
+          { title: "Teach what you know.", desc: "Useful posts get saved and shared, and that keeps bringing new people to you." },
+          { title: "Start with one platform.", desc: "Put your time into one account until it grows, then bring what works to other places." },
+          { title: "Talk with your followers.", desc: "Reply to comments and messages, because people stay with creators who feel close to them." },
+          { title: "Have a way to reach them yourself.", desc: "Collect emails or build a community, so you can always reach your audience, even if an app changes." }
+        ]
+      },
+      {
+        num: "11",
+        title: "Proof of Work",
+        idea: "Proof of work is anything people can see that shows what you're able to do. People trust what they can see much more than what you tell them, so proof gets you hired, paid and taken seriously.",
+        steps: [
+          { title: "Show your work in public.", desc: "Post your projects, results and lessons, so anyone can see what you've done without asking." },
+          { title: "Show how you made it.", desc: "Sharing your process proves the skill is yours and teaches people at the same time." },
+          { title: "Keep your best work in one place.", desc: "Make a simple page with your best projects, so you can send one link whenever someone asks." },
+          { title: "Make something useful for free.", desc: "A small project for someone you'd love to work with is a strong way to prove your skills." }
+        ]
+      },
+      {
+        num: "12",
+        title: "Knowing How to Sell",
+        idea: "Selling is helping someone see why what you offer is good for them. Every product, business and idea needs someone to sell it, so good sellers can make money almost anywhere.",
+        steps: [
+          { title: "Ask questions first.", desc: "Find out what the person really wants, so you can show how your offer gets them there." },
+          { title: "Talk about their result.", desc: "People buy the result they want, so talk about how their life or work gets better." },
+          { title: "Make the next step easy.", desc: "Tell people exactly what to do and how to do it, because confused people don't buy." },
+          { title: "Get used to hearing no.", desc: "A no is normal, and each one teaches you what to say better next time." }
+        ]
+      },
+      {
+        num: "13",
+        title: "Writing Clearly",
+        idea: "Clear writing lets your ideas reach people you'll never meet in person. It helps you sell, teach and explain in any job, and your words keep reaching new people long after you write them.",
+        steps: [
+          { title: "Use simple words.", desc: "Short, everyday words are easier to read, so more people finish what you write." },
+          { title: "Make one point at a time.", desc: "When each paragraph says one thing, the reader can follow you easily." },
+          { title: "Cut what doesn't help.", desc: "Read it again and delete every word the reader wouldn't miss." },
+          { title: "Write every day.", desc: "Writing is a skill like any other, so it gets easier and faster the more you do it." }
+        ]
+      },
+      {
+        num: "14",
+        title: "Using AI Well",
+        idea: "AI can now do a lot of work that used to take people days, but only if you know how to use it. People who use it well get more done, learn faster and can test many more ideas.",
+        steps: [
+          { title: "Give it full context.", desc: "Tell it who you are, what you want and what a good result looks like, because better input gives better answers." },
+          { title: "Use it every day.", desc: "Try it on real tasks from your work, so you learn what it does well and where it fails." },
+          { title: "Check what it gives you.", desc: "AI can sound sure and still be wrong, so always check the facts it gives you." },
+          { title: "Keep the final choices yours.", desc: "Let AI do the heavy work and decide the important things yourself, so your work still feels like you." }
+        ]
+      },
+      {
+        num: "15",
+        title: "Good Taste",
+        idea: "Taste is knowing what's good, what isn't, and why. Now that AI makes creating things easy, the people who can pick the best version are the ones who stand out.",
+        steps: [
+          { title: "Study the best work in your field.", desc: "Look at what the top people make again and again, until you can feel the difference." },
+          { title: "Ask why something works.", desc: "When something grabs you, break down what made it good, so you can use the same ideas." },
+          { title: "Keep making things.", desc: "Your eye usually improves faster than your hands, so keep making things until your work matches your taste." },
+          { title: "Collect what you love.", desc: "Save the posts, designs and ideas that impress you, so you always have a library to learn from." }
+        ]
+      },
+      {
+        num: "16",
+        title: "Speaking Well",
+        idea: "People decide a lot about you from how you speak, in meetings, on calls and in videos. If you speak clearly and calmly, people listen to you, trust you and remember what you said.",
+        steps: [
+          { title: "Slow down.", desc: "Speaking slower makes you sound more sure of yourself and gives people time to follow." },
+          { title: "Pause instead of saying um.", desc: "A short silence sounds confident, and filler words make you sound unsure." },
+          { title: "Record yourself and listen back.", desc: "It feels strange at first, but it shows you exactly what other people hear." },
+          { title: "Know your main point.", desc: "Decide the one thing you want people to remember, and say it more than once." }
+        ]
+      },
+      {
+        num: "17",
+        title: "Deep Focus",
+        idea: "Deep focus is working on one hard thing for a long time without checking your phone. Apps pull at your attention all day, so people who can stay focused learn faster and do better work.",
+        steps: [
+          { title: "Put your phone in another room.", desc: "When it's out of reach, you stop checking it without needing willpower." },
+          { title: "Work in blocks.", desc: "Set a time for one task and do only that task until the time is up." },
+          { title: "Start with short sessions.", desc: "Focus grows like a muscle, so begin with what you can manage and add a little each week." },
+          { title: "Get bored on purpose.", desc: "Waiting without your phone trains your brain to stay with one thing for longer." }
+        ]
+      },
+      {
+        num: "18",
+        title: "Knowing When to Quit",
+        idea: "Knowing when to quit means stopping what isn't working, so you have time for what could. Many people keep going only because they already put so much into it, and lose years that way.",
+        steps: [
+          { title: "Decide your checkpoint at the start.", desc: "Pick a date and the result you want by then, so you can judge it honestly when that day comes." },
+          { title: "Forget what you already spent.", desc: "Time and money you've put in are gone either way, so only ask if the next hour is worth it." },
+          { title: "Keep the lessons when you quit.", desc: "What you learned comes with you to the next thing, so quitting doesn't mean starting from zero." },
+          { title: "Ask someone honest.", desc: "A person outside the project can see what you're too close to notice." }
+        ]
+      },
+      {
+        num: "19",
+        title: "A Strong, Healthy Body",
+        idea: "Your body comes with you into every part of your life. When it's strong and healthy, you have more energy, think more clearly and feel better about yourself every day.",
+        steps: [
+          { title: "Lift weights.", desc: "Strength training keeps your muscles, bones and mood strong as you get older." },
+          { title: "Walk every day.", desc: "Walking is the easiest exercise to keep doing, and it helps your heart, mood and thinking." },
+          { title: "Eat mostly simple food.", desc: "Food with few ingredients keeps your energy steady during the day." },
+          { title: "Sleep enough.", desc: "Your body repairs itself while you sleep, so good sleep makes everything else work better." }
+        ]
+      },
+      {
+        num: "20",
+        title: "Dressing Well",
+        idea: "How you dress is one of the first things people notice about you. Clothes that fit well make you look more confident, so people take you more seriously from the start.",
+        steps: [
+          { title: "Get the fit right.", desc: "Clothes that fit your body look better than expensive clothes that don't." },
+          { title: "Keep it simple.", desc: "A few plain colours that go well together make getting dressed easy and always look good." },
+          { title: "Take care of what you own.", desc: "Clean shoes and neat clothes show people you pay attention to details." },
+          { title: "Dress for where you're going.", desc: "Match the people you're meeting, so you look like you belong there." }
+        ]
+      }
+    ];
+
+    // Render navigation
+    const nav = document.getElementById('nav');
+    advantages.forEach(a => {
+      const link = document.createElement('a');
+      link.href = `#adv-${a.num}`;
+      link.textContent = a.num;
+      nav.appendChild(link);
+    });
+
+    // Render content
+    const content = document.getElementById('content');
+    advantages.forEach(a => {
+      const section = document.createElement('section');
+      section.className = 'advantage';
+      section.id = `adv-${a.num}`;
+
+      let stepsHtml = a.steps.map(s => `
+        <li>
+          <strong>${s.title}</strong>
+          <p>${s.desc}</p>
+        </li>
+      `).join('');
+
+      section.innerHTML = `
+        <div class="advantage-header">
+          <span class="number">${a.num} / 20</span>
+          <h2 class="title">${a.title}</h2>
+        </div>
+        <div class="idea">
+          <strong>The Idea</strong>
+          ${a.idea}
+        </div>
+        <div class="steps">
+          <strong>How to Build It</strong>
+          <ol>${stepsHtml}</ol>
+        </div>
+      `;
+      content.appendChild(section);
+    });
+  </script>
+</body>
+</html>
